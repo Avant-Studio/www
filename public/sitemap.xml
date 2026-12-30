@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<url><loc>https://avantstudio.es/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://avantstudio.es/avant-knowledge/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://avantstudio.es/servicios/software/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://avantstudio.es/servicios/identidad-y-branding/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://avantstudio.es/servicios/audiovisual/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://avantstudio.es/servicios/diseno-web/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://avantstudio.es/proyectos/identidad-avant-studio/</loc><lastmod>2026-12-28</lastmod><video:video><video:thumbnail_loc>https://avantstudio.es/assets/video/marca-avant.jpg</video:thumbnail_loc><video:title>Vídeo de marca de Avant Studio</video:title><video:description>Mecanismos industriales en movimiento y el isotipo grabado en metal, que acaba siendo el logo.</video:description><video:content_loc>https://avantstudio.es/assets/video/marca-avant.mp4</video:content_loc></video:video></url>
+<url><loc>https://avantstudio.es/proyectos/video-brazo-robotico/</loc><lastmod>2026-12-28</lastmod><video:video><video:thumbnail_loc>https://avantstudio.es/assets/video/brazo.jpg</video:thumbnail_loc><video:title>Un brazo robótico, explicado</video:title><video:description>Los cinco ejes de un brazo robótico, el despiece de una articulación y un ciclo de trabajo.</video:description><video:content_loc>https://avantstudio.es/assets/video/brazo.mp4</video:content_loc></video:video></url>
+<url><loc>https://avantstudio.es/proyectos/video-trazabilidad-rfid/</loc><lastmod>2026-12-28</lastmod><video:video><video:thumbnail_loc>https://avantstudio.es/assets/video/rfid.jpg</video:thumbnail_loc><video:title>Trazabilidad RFID, explicada</video:title><video:description>Una línea con arco lector RFID, la etiqueta por dentro y el recorrido del dato hasta la gestión.</video:description><video:content_loc>https://avantstudio.es/assets/video/rfid.mp4</video:content_loc></video:video></url>
+<url><loc>https://avantstudio.es/contacto/</loc><lastmod>2026-12-28</lastmod></url>
+</urlset>

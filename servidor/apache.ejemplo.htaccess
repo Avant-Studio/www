@@ -1,0 +1,32 @@
+# Para un alojamiento con Apache: copiar en public/ con el nombre .htaccess
+ErrorDocument 404 /404.html
+DirectoryIndex index.html
+Options -Indexes
+AddType application/manifest+json .webmanifest
+AddType font/woff2 .woff2
+AddType text/javascript .js
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://avantstudio.es%{REQUEST_URI} [L,R=301]
+</IfModule>
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json application/manifest+json image/svg+xml application/xml text/plain
+</IfModule>
+<IfModule mod_headers.c>
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'sha256-Fp8tYVKyiMDr35Ovx/XS3sDG0DWBDcIfOQGUmo2jSaU=' 'sha256-uny99p3mhDAZLhtUurJ0nGH8uXq24y8TLPSyW3b15mA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+Header always set Strict-Transport-Security "max-age=15552000"
+Header set Cache-Control "no-cache"
+<FilesMatch "\.(webp|jpg|png|ico|mp4)$">
+Header set Cache-Control "public, max-age=86400"
+</FilesMatch>
+<FilesMatch "\.woff2$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+# Entorno de pruebas: quitar esta línea el día que se abra
+# Header always set X-Robots-Tag "noindex, nofollow"
+</IfModule>

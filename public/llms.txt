@@ -1,0 +1,20 @@
+# Avant Studio
+
+> Estudio de tecnología y diseño en Valencia para empresas industriales: software y digitalización, identidad y branding, producción audiovisual y web.
+
+Contacto: hola@avantstudio.es · Valencia (España)
+
+Quiénes somos: Àlex Serra (desarrollo de software) y Alba Sanjuan (diseño, marca y audiovisual)
+
+## Páginas
+
+- [Inicio](https://avantstudio.es/): Estudio de tecnología y diseño en Valencia para empresas industriales. Conectamos programas y datos, y creamos marcas, vídeos y webs.
+- [Avant Knowledge](https://avantstudio.es/avant-knowledge/): Avant Knowledge conecta las fuentes de información de tu empresa y responde a tus preguntas indicando de dónde sale cada dato. Primero estudiamos tu caso.
+- [Software y digitalización](https://avantstudio.es/servicios/software/): Ya tenéis los datos, pero repartidos. Estudiamos cómo conectar vuestro ERP con el resto de programas: cuadros de mando, automatización y desarrollo a medida.
+- [Identidad y branding](https://avantstudio.es/servicios/identidad-y-branding/): Diseño de marca para empresas que fabrican: logotipo, sistema visual, manual y materiales comerciales. Estudio en Valencia.
+- [Audiovisual y contenido](https://avantstudio.es/servicios/audiovisual/): Vídeo, 3D y motion para explicar lo que fabricáis: cómo se mueve una máquina, qué lleva dentro y cómo es el proceso. Con ejemplos propios.
+- [Web y presencia digital](https://avantstudio.es/servicios/diseno-web/): Webs claras, rápidas y fáciles de mantener para que el cliente entienda lo que hacéis y os escriba. Con ejemplos que se pueden navegar.
+- [Identidad de Avant Studio](https://avantstudio.es/proyectos/identidad-avant-studio/): Cómo construimos la identidad de Avant Studio: isotipo, retícula, color, tipografía, fondos, aplicaciones y vídeo de marca.
+- [Brazo robótico, explicado](https://avantstudio.es/proyectos/video-brazo-robotico/): Cinco ejes, una articulación que se abre pieza a pieza y un ciclo de trabajo. Ejemplo de vídeo de producto en 3D para explicar una máquina.
+- [Trazabilidad RFID, explicada](https://avantstudio.es/proyectos/video-trazabilidad-rfid/): Qué pasa cuando una caja cruza un arco lector RFID: la señal, la etiqueta por dentro y el recorrido del dato. Vídeo explicativo en 3D.
+- [Contacto y quiénes somos](https://avantstudio.es/contacto/): Escríbenos a hola@avantstudio.es. Al otro lado están Àlex Serra, desarrollador, y Alba Sanjuan, diseñadora. Estudiamos tu caso y te decimos si podemos ayudarte.
